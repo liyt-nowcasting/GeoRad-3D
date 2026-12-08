@@ -1,0 +1,4 @@
+# Install only if these extensions are missing from the active environment.
+# Build against its existing CUDA-enabled PyTorch; see docs/INSTALL.md.
+causal-conv1d>=1.4.0
+mamba-ssm

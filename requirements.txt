@@ -1,0 +1,15 @@
+# Python dependencies. Keep an existing working PyTorch/torchvision installation.
+# CUDA extensions are listed separately in requirements_cuda.txt.
+numpy
+h5py
+scipy
+Pillow
+tqdm
+plyfile
+tensorboard
+lightning
+transformers
+lpips
+opencv-python-headless
+packaging
+ninja
